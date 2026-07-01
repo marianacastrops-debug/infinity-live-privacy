@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — Infinity Live</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #060c18;
+    color: #c8ddf0;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #1e3055;
+  }
+  .logo {
+    font-size: 28px;
+    font-weight: 900;
+    color: #fff;
+    letter-spacing: -1px;
+  }
+  .logo span { color: #00e5ff; }
+  .badge {
+    font-size: 10px;
+    font-weight: 700;
+    color: #00e5ff;
+    border: 1px solid rgba(0,229,255,0.3);
+    border-radius: 4px;
+    padding: 2px 8px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+  .updated {
+    font-size: 12px;
+    color: #4a7090;
+    margin-bottom: 36px;
+  }
+  h2 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #00e5ff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 32px 0 12px;
+  }
+  p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #8aa8c8;
+    margin-bottom: 12px;
+  }
+  ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  ul li {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #8aa8c8;
+    padding-left: 20px;
+    position: relative;
+  }
+  ul li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: #1e3055;
+  }
+  ul li strong { color: #c8ddf0; }
+  .card {
+    background: rgba(13, 26, 48, 0.6);
+    border: 1px solid #1e3055;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin: 16px 0;
+  }
+  .card.green { border-color: rgba(0,230,118,0.3); }
+  .card.green p { color: #6ec89a; }
+  .footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid #1e3055;
+    font-size: 13px;
+    color: #4a7090;
+    text-align: center;
+  }
+  .footer a { color: #00e5ff; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <div class="logo">Infinity<span>Live</span></div>
+    <div class="badge">Extensão Chrome</div>
+  </div>
+
+  <h1>Política de Privacidade</h1>
+  <p class="updated">Última atualização: Julho de 2026</p>
+
+  <div class="card green">
+    <p>A extensão Infinity Live <strong>não coleta, não armazena e não transmite dados pessoais</strong> dos usuários para servidores de terceiros. Sua privacidade é nossa prioridade.</p>
+  </div>
+
+  <h2>1. O que processamos</h2>
+  <p>Os únicos dados processados pela extensão são:</p>
+  <ul>
+    <li><strong>Métricas da sua live no TikTok</strong> — lidas diretamente da página que você já está acessando, usadas apenas para exibir no painel da extensão. Nenhum dado é enviado para fora do seu navegador.</li>
+    <li><strong>Chave de licença</strong> — armazenada localmente no Chrome (<code>chrome.storage.local</code>) para verificar se o acesso à ferramenta é válido.</li>
+    <li><strong>Configurações</strong> (volumes, intervalos, toggles) — salvas apenas localmente no seu navegador.</li>
+  </ul>
+
+  <h2>2. O que NÃO fazemos</h2>
+  <ul>
+    <li>Não coletamos suas credenciais de login no TikTok</li>
+    <li>Não coletamos dados dos seus clientes ou espectadores</li>
+    <li>Não rastreamos seu histórico de navegação</li>
+    <li>Não vendemos, alugamos ou compartilhamos dados com terceiros</li>
+    <li>Não exibimos anúncios</li>
+  </ul>
+
+  <h2>3. Comunicações externas</h2>
+  <p>A extensão pode se comunicar com os seguintes serviços externos:</p>
+  <div class="card">
+    <ul>
+      <li><strong>Supabase (supabase.co)</strong> — verificação de licença válida. Apenas o identificador único do dispositivo é enviado para confirmar o acesso.</li>
+      <li><strong>Telegram API</strong> — somente se você configurar notificações via Telegram. Você controla quando e se isso acontece.</li>
+      <li><strong>Servidor local porta 7892</strong> — comunicação exclusivamente dentro do seu próprio computador, para roteamento de áudio via VB-Cable. Funcionalidade completamente opcional.</li>
+    </ul>
+  </div>
+
+  <h2>4. Armazenamento e retenção</h2>
+  <p>Todos os dados de configuração ficam armazenados localmente no seu navegador via <code>chrome.storage.local</code>. Desinstalando a extensão, todos esses dados são apagados automaticamente. Nenhuma informação fica retida em servidores externos.</p>
+
+  <h2>5. Seus direitos</h2>
+  <p>Como não coletamos dados pessoais identificáveis, não há dados para solicitar exclusão ou portabilidade. Você pode a qualquer momento:</p>
+  <ul>
+    <li>Desinstalar a extensão para apagar todas as configurações locais</li>
+    <li>Limpar o armazenamento local nas configurações do Chrome</li>
+    <li>Entrar em contato conosco para dúvidas</li>
+  </ul>
+
+  <h2>6. Contato</h2>
+  <p>Em caso de dúvidas sobre esta política, entre em contato pelo site <a href="https://infinitylivementoria.shop" style="color:#00e5ff;">infinitylivementoria.shop</a>.</p>
+
+  <div class="footer">
+    <p>© 2026 Infinity Live · <a href="https://infinitylivementoria.shop">infinitylivementoria.shop</a></p>
+    <p style="margin-top:6px;">Esta política aplica-se à extensão Infinity Live disponível na Chrome Web Store.</p>
+  </div>
+
+</div>
+</body>
+</html>
